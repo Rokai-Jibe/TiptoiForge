@@ -12,11 +12,11 @@ and writes the `.gme` files of the Ravensburger TipToi pen.
 > [Rokai-Jibe/TiptoiForge](https://github.com/Rokai-Jibe/TiptoiForge) fork of
 > [tip-toi-reveng](https://github.com/entropia/tip-toi-reveng).
 
-| ![New project](docs/screenshots/01-new-project.png) | ![Open a .gme](docs/screenshots/02-open-gme.png) |
+| ![New project]() | ![Open a .gme]() |
 | :---: | :---: |
 | *New project wizard* | *Open & inspect an existing .gme* |
 
-| ![YAML editor](docs/screenshots/05-editor.png) | ![Debug mode](docs/screenshots/03-debug.png) |
+| ![YAML editor](docs/) | ![Debug mode]() |
 | :---: | :---: |
 | *YAML editor with live validation & audio panel* | *Debug mode: generate a code-reading .gme* |
 
