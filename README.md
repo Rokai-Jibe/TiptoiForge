@@ -15,6 +15,18 @@ new files from scratch; see below for details.
 If you want to learn more please have a look into our wiki
 (https://github.com/entropia/tip-toi-reveng/wiki).
 
+## 🖥️ TiptoiForge — a modern GUI
+
+This fork adds [**TiptoiForge**](gui/), a cross-platform desktop app
+(Tauri 2 + React) that wraps `tttool` so you can create and edit TipToi books
+**without the command line**: edit the YAML, assemble the `.gme`, print the
+OID codes, open and tweak existing books. See the
+[GUI README](gui/README.md) for install & development.
+
+> **macOS release:** grab the `.dmg` from the
+> [Releases](https://github.com/Rokai-Jibe/TiptoiForge/releases) page — it
+> bundles `tttool` for all platforms, nothing else to install.
+
 The tttool tool
 ---------------
 
